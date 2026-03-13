@@ -1,7 +1,7 @@
----
-name: list-building-complete-playbook
-description: End-to-end playbook for B2B list building, data sourcing, ICP scoring, and CRM hygiene. Use when the user asks how to build a list, where to find emails, how to define ICP, how to use Sales Navigator, how to verify data, or how to avoid bouncing emails. Also triggers on "sourcing", "apollo search", "clay enrichment", "data quality", "abm list", "buying committee".
----
+> **Agent Skill:** `list-building-complete-playbook`
+> 
+> **Description:** End-to-end playbook for B2B list building, data sourcing, ICP scoring, and CRM hygiene. Use when the user asks how to build a list, where to find emails, how to define ICP, how to use Sales Navigator, how to verify data, or how to avoid bouncing emails. Also triggers on "sourcing", "apollo search", "clay enrichment", "data quality", "abm list", "buying committee".
+
 
 ## Setup (Run Once Per Session)
 
